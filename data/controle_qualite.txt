@@ -1,0 +1,26 @@
+Classeurs lus : 245
+Rejetes : 2
+Semaines distinctes : 198 (2023-01-06 a 2026-11-13)
+Doublons ecartes : 45
+Lignes du CSV : 1188
+
+== Rejets (2) ==
+STAT_OPCVM_HEBDO_AMMC_21072023.xlsx : somme des categories differente du total (souscriptions)
+stat_opcvm_hebdo_ammc-11.07.2025.xlsx : section introuvable : souscriptions et rachats
+
+== Conflits (1) ==
+2023-12-29 : contenus differents (STAT_OPCVM_HEBDO_AMMC_29122023_Annule_et_remplace_0.xls, STAT_OPCVM_HEBDO_AMMC_29122023_Annule_et_remplace.xls, STAT_OPCVM_HEBDO_AMMC_29122023_2.xls, STAT_OPCVM_HEBDO_AMMC_29122023_1.xls, STAT_OPCVM_HEBDO_AMMC_29122023_0.xls, STAT_OPCVM_HEBDO_AMMC_29122023.xls) ; retenu STAT_OPCVM_HEBDO_AMMC_29122023_Annule_et_remplace_0.xls
+
+== Dates divergentes (1) ==
+stat_opcvm_hebdo_ammc_28032024.xlsx : titre 2024-06-28, nom 2024-03-28 (titre retenu)
+
+== Semaines manquantes (5) ==
+entre 2024-08-02 et 2024-08-16 (14 jours)
+entre 2024-12-20 et 2025-01-03 (14 jours)
+entre 2025-07-04 et 2025-07-18 (14 jours)
+entre 2026-03-13 et 2026-03-24 (11 jours)
+entre 2026-05-08 et 2026-05-22 (14 jours)
+
+== Chiffres repetes (0) ==
+
+== Ruptures de chainage (0) ==
