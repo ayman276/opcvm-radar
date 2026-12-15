@@ -1,0 +1,5 @@
+modele,exactitude,precision,rappel,auc,n
+MLlib : foret aleatoire,0.605,0.745,0.299,0.648,258
+persistance,0.473,0.462,0.433,0.472,258
+majoritaire par categorie,0.508,,0.0,0.548,258
+calendrier (categorie x fin de trimestre),0.531,0.75,0.071,0.569,258

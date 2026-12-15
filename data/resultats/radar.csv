@@ -1,0 +1,7 @@
+categorie,derniere_semaine,semaine_predite,proba_decollecte,niveau_risque,taux_flux_pct_cette_semaine,fin_de_trimestre_predite
+Obligations CT,2026-09-25,2026-10-02,0.485,Moyen,-11.04,0
+Monétaire,2026-09-25,2026-10-02,0.363,Faible,-4.97,0
+Contractuel,2026-09-25,2026-10-02,0.343,Faible,-5.13,0
+Obligations MLT,2026-09-25,2026-10-02,0.321,Faible,0.01,0
+Actions,2026-09-25,2026-10-02,0.314,Faible,-0.5,0
+Diversifiés,2026-09-25,2026-10-02,0.277,Faible,-0.26,0
